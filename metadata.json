@@ -1,0 +1,6 @@
+{
+  "name": "Harold Hemmings Coconut Oil",
+  "description": "An exact modern clone of the premium Harold Hemmings Coconut Oil website with benefits, products, reviews, and interactive forms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
